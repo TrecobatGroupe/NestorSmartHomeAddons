@@ -1,5 +1,5 @@
 name: NESTOR Wi-Fi AP
-version: 0.2.1
+version: 0.3.0
 slug: nestor_wifi_ap
 description: Wi-Fi d'identification de la Box (point d'accès NESTOR-<n° de série>), ouvert tant que l'Ethernet n'a pas d'IP
 arch:
@@ -11,6 +11,8 @@ init: true
 hassio_api: true
 hassio_role: manager
 host_network: true
+map:
+  - share:ro
 privileged:
   - NET_ADMIN
   - NET_RAW
