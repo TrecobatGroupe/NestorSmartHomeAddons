@@ -1,5 +1,5 @@
 name: Nestor SignalR
-version: 1.7.2
+version: 3.0.1
 slug: nestor_signalr_addon
 description: >-
   Addon Nestor — relie Home Assistant (WebSocket) à Azure SignalR Serverless :
@@ -14,12 +14,17 @@ init: false
 hassio_api: true
 hassio_role: manager
 homeassistant_api: true
+ports:
+  48443/tcp: 48443
+ports_description:
+  48443/tcp: Hub local de l'app mobile (mTLS)
 devices:
   - /dev/tpmrm0
 map:
   - ssl:ro
   - config:rw
   - backup:ro
+  - share:rw
 
 options:
   signalr:
