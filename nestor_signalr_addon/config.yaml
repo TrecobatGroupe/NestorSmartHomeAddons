@@ -1,5 +1,5 @@
 name: Nestor SignalR
-version: 3.7.6
+version: 3.8.0
 slug: nestor_signalr_addon
 description: >-
   Addon Nestor — relie Home Assistant (WebSocket) à Azure SignalR Serverless :
@@ -44,6 +44,7 @@ options:
       - "input_boolean."
       - "input_number."
       - "input_select."
+  registry:
     credential_url: "https://registry-auth.dev.nestor-smarthome.com/credential"
   registry_server: "registry.dev.nestor-smarthome.com"
   tunnel:
