@@ -1,5 +1,5 @@
 name: Nestor MQTT
-version: 1.10.1
+version: 1.10.2
 slug: nestor_mqtt_addon
 description: >-
   Addon Nestor — publie la télémétrie de Home Assistant (états d'entités) vers Azure Event Grid MQTT.
@@ -15,6 +15,8 @@ devices:
   - /dev/tpmrm0
 map:
   - ssl:ro
+backup_exclude:
+  - "telemetry-spool/*.jsonl"
 
 options:
   event_grid_mqtt:
