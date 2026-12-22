@@ -1,5 +1,5 @@
 name: Nestor SignalR
-version: 3.14.1
+version: 3.15.0
 slug: nestor_signalr_addon
 description: >-
   Addon Nestor — relie Home Assistant (WebSocket) à Azure SignalR Serverless :
@@ -11,6 +11,7 @@ arch:
 startup: services
 boot: auto
 init: false
+timeout: 20
 hassio_api: true
 hassio_role: manager
 homeassistant_api: true
@@ -28,7 +29,7 @@ map:
 
 options:
   signalr:
-    negotiate_url: "https://<functions>.azurewebsites.net/api/negotiate"
+    negotiate_url: ""
   ha:
     entity_filter:
       - "light."
