@@ -1,5 +1,5 @@
 name: Nestor SignalR
-version: 3.15.0
+version: 3.17.0
 slug: nestor_signalr_addon
 description: >-
   Addon Nestor — relie Home Assistant (WebSocket) à Azure SignalR Serverless :
@@ -37,11 +37,15 @@ options:
       - "sensor."
       - "binary_sensor."
       - "cover."
+      - "lock."
+      - "vacuum."
+      - "valve."
+      - "siren."
+      - "button."
       - "climate."
       - "fan."
       - "scene."
       - "automation."
-      - "select."
       - "input_boolean."
       - "input_number."
       - "input_select."
