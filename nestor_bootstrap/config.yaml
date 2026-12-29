@@ -1,7 +1,7 @@
-name: NESTOR Bootstrap
-version: 1.0.4
+name: Nestor Bootstrap
+version: 1.0.5
 slug: nestor_bootstrap
-description: Provisioning initial et renouvellement du certificat mTLS de la Box
+description: Add-on Nestor.
 arch:
   - amd64
   - aarch64
@@ -14,7 +14,6 @@ map:
 devices:
   - /dev/tpmrm0
 options:
-  est_base_url: "https://est.nestor.trecobat.fr"
   identity_provider: "tpm2"
   identity_key_uri: "handle:0x81000001"
   mtls_key_parent: "0x81000002"
@@ -22,7 +21,7 @@ options:
   renewal_threshold_days: 30
   check_interval_hours: 12
 schema:
-  est_base_url: url
+  est_base_url: url?
   identity_provider: str
   identity_key_uri: str
   mtls_key_parent: str?
