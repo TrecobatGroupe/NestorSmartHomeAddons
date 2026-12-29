@@ -1,7 +1,7 @@
-name: NESTOR Wi-Fi AP
-version: 0.3.4
+name: Nestor Wi-Fi AP
+version: 0.3.5
 slug: nestor_wifi_ap
-description: Wi-Fi d'identification de la Box (point d'accès NESTOR-<n° de série>), ouvert tant que l'Ethernet n'a pas d'IP
+description: Add-on Nestor.
 arch:
   - aarch64
   - amd64
@@ -22,8 +22,6 @@ options:
   lan_allow_cidrs: []
   lan_allow_mdns: true
   lan_extra_ifaces: []
-  lan_open_ports:
-    - 48443
 
 schema:
   lan_lockdown: bool
@@ -32,7 +30,5 @@ schema:
   lan_allow_mdns: bool
   lan_extra_ifaces:
     - str
-  lan_open_ports:
-    - int(1,65535)
 
 image: registry.dev.nestor-smarthome.com/nestor-wifi-ap
